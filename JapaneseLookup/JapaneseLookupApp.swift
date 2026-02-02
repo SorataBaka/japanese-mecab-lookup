@@ -1,14 +1,12 @@
-//
-//  JapaneseLookupApp.swift
-//  JapaneseLookup
-//
-//  Created by Christian Harjuno on 2026/02/02.
-//
-
 import SwiftUI
 
 @main
 struct JapaneseLookupApp: App {
+    
+    // --- ADD THIS LINE ---
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    // ---------------------
+
     var body: some Scene {
         WindowGroup {
             ContentView()
